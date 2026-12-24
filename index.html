@@ -1,0 +1,467 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090914">
+    <title>ZYVORA | Elevate Your Everyday</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="announcement">
+        ✦ WELCOME TO ZYVORA — ELEVATE YOUR EVERYDAY ✦
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">✦ ZYVORA<span>.</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Shop</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="search-icon" id="searchToggle">⌕</button>
+
+            <button class="cart-button" id="cartToggle">
+                ♧ Cart <span id="cartCount">0</span>
+            </button>
+
+            <button class="orders-button" id="ordersToggle">
+                My Orders
+            </button>
+        </div>
+    </header>
+
+    <!-- SEARCH -->
+    <section class="search-section" id="searchSection">
+        <input type="text" id="searchInput" placeholder="Search products...">
+    </section>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">YOUR NEXT FAVOURITE STORE</span>
+
+                <h1>
+                    Discover Your<br>
+                    <span>Perfect Style.</span>
+                </h1>
+
+                <p>
+                    Explore a world of premium essentials, modern technology
+                    and everyday lifestyle products.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#products" class="primary-btn">Explore Collection ↗</a>
+                    <a href="#categories" class="secondary-btn">View Categories</a>
+                </div>
+
+                <div class="stats">
+                    <div>
+                        <strong>50+</strong>
+                        <small>Products</small>
+                    </div>
+
+                    <div>
+                        <strong>4.9/5</strong>
+                        <small>Customer Rating</small>
+                    </div>
+
+                    <div>
+                        <strong>100%</strong>
+                        <small>Style Focused</small>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="glow"></div>
+
+                <div class="hero-product">
+
+                    <span class="new-tag">✦ NEW ARRIVAL</span>
+
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700" alt="Premium headphones">
+
+                    <div class="hero-product-caption">
+                        <span>PREMIUM AUDIO</span>
+                        <strong>Sound Beyond Limits.</strong>
+                    </div>
+
+                </div>
+
+                <div class="floating-star">✦</div>
+
+            </div>
+
+        </section>
+
+        <!-- INTRO -->
+        <section class="intro-strip">
+
+            <div>
+                <span>✦</span>
+                <h3>Curated Collection</h3>
+                <p>Products worth exploring</p>
+            </div>
+
+            <div>
+                <span>◇</span>
+                <h3>Premium Quality</h3>
+                <p>Style meets functionality</p>
+            </div>
+
+            <div>
+                <span>↗</span>
+                <h3>Easy Shopping</h3>
+                <p>A smooth shopping experience</p>
+            </div>
+
+        </section>
+
+        <!-- CATEGORIES -->
+        <section class="categories section" id="categories">
+
+            <div class="section-heading">
+                <span class="eyebrow">EXPLORE YOUR INTERESTS</span>
+                <h2>Shop by <span>Category.</span></h2>
+                <p>Find something that matches your style.</p>
+            </div>
+
+            <div class="category-grid">
+
+                <button class="category-card" data-category="Electronics">
+                    <span>🎧</span>
+                    <strong>Electronics</strong>
+                    <small>Explore collection ↗</small>
+                </button>
+
+                <button class="category-card" data-category="Fashion">
+                    <span>👟</span>
+                    <strong>Fashion</strong>
+                    <small>Explore collection ↗</small>
+                </button>
+
+                <button class="category-card" data-category="Accessories">
+                    <span>⌚</span>
+                    <strong>Accessories</strong>
+                    <small>Explore collection ↗</small>
+                </button>
+
+                <button class="category-card" data-category="Lifestyle">
+                    <span>🎒</span>
+                    <strong>Lifestyle</strong>
+                    <small>Explore collection ↗</small>
+                </button>
+
+                <button class="category-card" data-category="Beauty & Makeup">
+                    <span>💄</span>
+                    <strong>Beauty & Makeup</strong>
+                    <small>Explore collection ↗</small>
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- PRODUCTS -->
+        <section class="products section" id="products">
+
+            <div class="section-heading">
+                <span class="eyebrow">HANDPICKED FOR YOU</span>
+                <h2>Featured <span>Products.</span></h2>
+                <p>Discover your next everyday favourite.</p>
+            </div>
+
+            <div class="filter-bar">
+
+                <button class="filter-btn active" data-filter="All">All</button>
+                <button class="filter-btn" data-filter="Electronics">Tech</button>
+                <button class="filter-btn" data-filter="Fashion">Fashion</button>
+                <button class="filter-btn" data-filter="Accessories">Accessories</button>
+                <button class="filter-btn" data-filter="Lifestyle">Lifestyle</button>
+                <button class="filter-btn" data-filter="Beauty & Makeup">Beauty & Makeup</button>
+
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+
+            <p class="empty-message" id="emptyMessage" hidden>
+                No products found. Try another search.
+            </p>
+
+        </section>
+
+        <!-- PROMO -->
+        <section class="promo section" id="about">
+
+            <div>
+                <span class="eyebrow">THE ZYVORA EXPERIENCE</span>
+
+                <h2>
+                    Make Every Choice<br>
+                    <span>Count.</span>
+                </h2>
+
+                <p>
+                    Discover products that bring style and convenience together.
+                </p>
+
+                <a href="#products" class="primary-btn">Explore Now ↗</a>
+            </div>
+
+            <div class="promo-art">
+                <span>✦</span>
+                <strong>ZYVORA<br>COLLECTION</strong>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-brand">
+            <a href="#home" class="logo">✦ ZYVORA<span>.</span></a>
+            <p>Elevate your everyday.<br>Discover something extraordinary.</p>
+        </div>
+
+        <div>
+            <h4>Explore</h4>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#categories">Categories</a>
+        </div>
+
+        <div>
+            <h4>Experience</h4>
+            <a href="#about">About ZYVORA</a>
+            <a href="#products">Featured Collection</a>
+        </div>
+
+        <p class="copyright">© 2026 ZYVORA. All rights reserved.</p>
+
+    </footer>
+
+    <!-- CART OVERLAY -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- CART DRAWER -->
+    <aside class="cart-drawer" id="cartDrawer">
+
+        <div class="drawer-header">
+
+            <div>
+                <span class="eyebrow">YOUR SELECTION</span>
+                <h2>Your Cart <span id="drawerCount">(0)</span></h2>
+            </div>
+
+            <button class="close-btn" id="closeCart">✕</button>
+
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <p class="cart-empty">Your cart is empty. Start exploring!</p>
+        </div>
+
+        <div class="cart-bottom">
+
+            <div class="subtotal">
+                <span>Subtotal</span>
+                <strong id="cartSubtotal">₹0</strong>
+            </div>
+
+            <div class="subtotal total">
+                <span>Total</span>
+                <strong id="cartTotal">₹0</strong>
+            </div>
+
+            <button class="checkout-btn" id="checkoutBtn" disabled>
+                Proceed to Checkout ↗
+            </button>
+
+            <button class="clear-btn" id="clearCart">
+                Clear Cart
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- PRODUCT DETAILS MODAL -->
+    <div class="modal-overlay" id="productModal">
+
+        <div class="modal product-modal">
+
+            <button class="close-btn modal-close" id="closeProductModal">✕</button>
+
+            <div id="productDetails"></div>
+
+        </div>
+
+    </div>
+
+    <!-- CHECKOUT MODAL -->
+    <div class="modal-overlay" id="checkoutModal">
+
+        <div class="modal checkout-modal">
+
+            <button class="close-btn modal-close" id="closeCheckoutModal">✕</button>
+
+            <span class="eyebrow">COMPLETE YOUR PURCHASE</span>
+
+            <h2>Secure <span>Checkout.</span></h2>
+
+            <p class="modal-subtitle">
+                Enter your details to place your demo order.
+            </p>
+
+            <form id="checkoutForm">
+
+                <label for="customerName">Full Name</label>
+
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+                <label for="customerPhone">Phone Number</label>
+
+                <input
+                    type="tel"
+                    id="customerPhone"
+                    placeholder="Enter 10-digit phone number"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    required
+                >
+
+                <label for="customerAddress">Delivery Address</label>
+
+                <textarea
+                    id="customerAddress"
+                    placeholder="Enter your complete delivery address"
+                    rows="3"
+                    required
+                ></textarea>
+
+                <div class="checkout-order-summary">
+
+                    <h3>Order Summary</h3>
+
+                    <div id="checkoutItems"></div>
+
+                    <div class="checkout-total">
+                        <span>Order Total</span>
+                        <strong id="checkoutTotal">₹0</strong>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="checkout-btn" id="placeOrderBtn">
+                    Place Order ✓
+                </button>
+
+            </form>
+
+            <p class="demo-note">
+                Demo checkout — no actual payment will be made.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- MY ORDERS MODAL -->
+    <div class="modal-overlay" id="ordersModal">
+
+        <div class="modal orders-modal">
+
+            <button class="close-btn modal-close" id="closeOrdersModal">✕</button>
+
+            <span class="eyebrow">YOUR SHOPPING HISTORY</span>
+
+            <h2>My <span>Orders.</span></h2>
+
+            <p class="modal-subtitle">
+                View your previously placed orders.
+            </p>
+
+            <div id="ordersList">
+
+                <div class="orders-empty">
+                    <span>📦</span>
+                    <h3>No Orders Yet</h3>
+                    <p>Your placed orders will appear here.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ORDER SUCCESS MODAL -->
+    <div class="modal-overlay" id="successModal">
+
+        <div class="modal success-modal">
+
+            <button class="close-btn modal-close" id="closeSuccessModal">✕</button>
+
+            <div class="success-icon">✓</div>
+
+            <span class="eyebrow">ORDER CONFIRMED</span>
+
+            <h2>Thank You!</h2>
+
+            <p>Your demo order has been placed successfully.</p>
+
+            <div class="success-order-info">
+
+                <span>Order ID</span>
+                <strong id="successOrderId">ZYVORA-0000</strong>
+
+                <span>Order Total</span>
+                <strong id="successOrderTotal">₹0</strong>
+
+            </div>
+
+            <button class="checkout-btn" id="viewMyOrders">
+                View My Orders
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast"></div>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
